@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Training artifacts
+runs/
+logs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Data
+data/
+data_csv/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Config
+*.local.yaml
+*.local.json
